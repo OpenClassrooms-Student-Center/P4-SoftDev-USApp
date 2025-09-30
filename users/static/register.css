@@ -1,0 +1,17 @@
+.register-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-header {
+    font-family: "Istok Web", Arial, Helvetica, sans-serif;
+}
+
+.register-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: "Nunito", Arial, Helvetica, sans-serif;
+}
